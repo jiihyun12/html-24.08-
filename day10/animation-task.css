@@ -1,0 +1,97 @@
+    /* 1) 1초마다 반짝이는 별 효과 만들기
+    2) 글자가 아래서 위로 올라와서 멈추는 효과 만들기
+    3) 통통튀는 공 효과 만들기
+    4) 2배 커졌다가 원래 크기로 돌아오는 이미지 효과 만들기
+    5) 순서대로 튀어오르는 블록 효과 만들기   */
+
+
+    .star{                /* 계속반복 무한반복 */
+        animation: twinkle 1s linear infinite;
+    }
+
+    .text{
+        animation: text-animation 1s ease-in forwards;
+    }
+
+    .ball{
+        background-color: green;
+        border-radius: 50%;
+        width: 200px;
+        height: 200px;
+        animation: bounce 2s ease-in;
+    }
+
+    .ball2{
+        background-color: pink;
+        border-radius: 50%;
+        width: 200px;
+        height: 200px;
+        animation: scale-up 1s ease-in;
+    }
+
+    #container{
+        position: relative;
+        top: 200px;
+        display: flex;
+        gap: 4px;
+    }
+
+    .box{
+        width: 100px;
+        height: 100px;
+        background-color: orange;
+    }
+
+    /* box에 통채로 넣으면 한번에 들어가니까 첫 번째 요소부터 들어가게 */
+    .box1{                          
+        animation: box-up 0.5s ease-in 0 forwards;
+    }
+
+    .box2{                           
+        animation: box-up 0.5s ease-in 0.1s forwards;
+    }
+    
+    .box3{                            
+        animation: box-up 0.5s ease-in 0.2s forwards;
+    }
+
+    .box4{                           
+        animation: box-up 0.5s ease-in 0.3s forwards;
+    }
+
+    .box5{                             
+        animation: box-up 0.5s ease-in 0.4s forwards;
+    }
+
+    @keyframes twinkle{
+        0%{opacity: 1;}
+        50%{opacity: 0;}
+        100%{opacity: 1;}
+    }
+
+    @keyframes text-animation{
+        from{transform: translate(0, 60px); opacity: 0;}
+        to{transform: translate(0,0); opacity: 1;}
+    }
+
+    @keyframes bounce{
+      0%{transform: translate(0,-80px);}
+      20%{transform: translate(0,0);}
+      40%{transform: translate(0,-40px);}
+      60%{transform: translate(0,0);}
+      80%{transform: translate(0,-20px);}
+      100%{transform: translate(0,0);}
+    }
+
+    @keyframes scale-up{
+        0%{transform: scale(0);}
+        50%{transform: scale(2);}
+        100%{transform: scale(0);}
+    }
+
+
+    @keyframes box-up{
+        0%{transform: translate(0,0);}
+        50%{transform: translate(0, -20px);}
+        100%{transform: translate(0,0);}
+    }

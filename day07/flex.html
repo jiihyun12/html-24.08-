@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex</title>
+    <style>
+        #flex-wrap{
+            display: flex;
+
+            /* 원래 flex는 좌에서 우로 (행)*/
+
+            /* 메인축을 바꾸는 속성 (열로 바꾸기)*/
+            /* flex-direction: column; */
+
+            height: 500px;
+
+            /* 메인축을 결정짓는 친구 */
+            justify-content: center;
+            /* 반대축을 결정짓는 친구 */
+            align-items: center;
+        }
+        #flex-wrap div{
+            width: 100px;
+            height: 100px;
+            margin: 4px;
+            background-color: orange;
+        }
+
+        .item1{
+            order: 1;
+        }
+        .item2{
+         order: 3;
+        }
+
+        .item3{
+            order: 2;
+        }
+
+        /* 무조건 첫 번째 */
+        .item4{
+            order: -1;
+        }
+        
+
+        </style>
+</head>
+<body>
+    <div id="flex-wrap">
+        <div class="item item1">item1</div>
+        <div class="item item2">item2</div>
+        <div class="item item3">item3</div>
+        <div class="item item4">item4</div>
+    </div>
+</body>
+</html>

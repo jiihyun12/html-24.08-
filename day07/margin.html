@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>margin</title>
+    <style>
+        div{
+            width: 100px;
+            height: 100px;
+            background-color: orange;
+        }
+        #div1{
+            /* 
+            margin은 위 아래가 겹치면 그 중에 제일 큰 값을 적용시켜준다.
+            ex) 위의 1번에게 50을 주고 아래의 2번에게 80을 준다면
+            2번의 80만 적용된다.
+            */
+            
+            /* margin: 100px 30px 100px 30px; */ /* 상 우 하 좌 - 시계방향 */
+            /* margin: 100px 30px; */ /* 두 개 값이 일치할 때 */
+            margin: 100px; /* 모두 같을 때 */
+            /* 마진의 오토속성을 사용하면 좌우 배치를 자유롭게 할 수 있다. */
+            
+            border: solid 2px red;
+            box-sizing: border-box;
+
+            padding: 100px; /* 안의 여백 */           
+        }
+        #div2{
+            margin-bottom: 50px;
+            margin-left: 100px;
+            /* margin-top: 80px;*/
+        }
+    </style>
+</head>
+
+<body>
+    <div id="div1"></div>
+    <div id="div2"></div>
+</body>
+</html>

@@ -1,0 +1,41 @@
+#container{
+    position: relative;
+    width: 100%;
+}
+
+.ans1{
+    position: absolute;
+    top: 30%;
+    right: 42%;
+
+
+}
+
+.ans2{
+    position: absolute;
+    bottom: 25%;
+    right: 5%;
+
+}
+
+.ans3{
+    position: absolute;
+    bottom: 4%;
+    right: 4%
+
+}
+
+.ans4{
+    position: absolute;
+    top: 12%;
+    right: 27%;
+
+}
+
+.ans5{
+    position: absolute;
+    bottom: 18%;
+    right: 25%;
+
+
+}

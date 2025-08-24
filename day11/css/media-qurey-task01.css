@@ -1,0 +1,33 @@
+#container{
+    display: flex;
+    gap: 4px;
+}
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: pink;
+}
+
+
+/* desktop의 애니메이션 */
+@keyframes up-down{
+    0%{transform: translate(0,0);}
+    50%{transform: translate(0,40px);}
+    100%{transform: translate(0,0);}
+}
+
+/* mobile화면의 box들이 세로로 배치될 수 있게 */
+@media screen and (min-width:345px) and (max-width:767px){
+    #container{
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+/* desktop의 미디어쿼리 */
+/* delay값을 줘서 물결치는듯한 움직임을 준다. */
+@media screen and (min-width:1280px){
+    .box1{animation: up-down 0.5s ease-in forwards;}
+    .box2{animation: up-down 0.5s ease-in 0.5s forwards;}
+    .box3{animation: up-down 0.5s ease-in 1s  forwards;}
+}

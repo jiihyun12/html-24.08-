@@ -1,0 +1,23 @@
+.container-wrapper {
+    display: flex;
+    width: 420px;
+    padding: 40px;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+  }
+  
+  
+  #container{
+    display: flex;
+    width: min(416px, 100%);
+    flex-wrap: wrap;
+  }
+  
+  #container .box{
+    width: 200px;
+    height: 100px;
+    margin: 4px;
+    background-color: orange;
+    box-sizing: border-box;
+  }
